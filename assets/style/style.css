@@ -1,0 +1,3793 @@
+body {
+    background: #818181;
+    margin: 0;
+    padding: 0;
+}
+
+body * {
+    font-family: 'Montserrat', serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    width: 1440px;
+    gap: 0;
+    margin: 0 auto;
+    background: white;
+    z-index: 0;
+}
+
+/*Шапка*/
+.header {
+    display: flex;
+    position: relative;
+    align-items: center;
+    width: 1440px;
+    height: 76px;
+    margin-top: 0;
+    background: #FFFFFF;
+    box-shadow: inset 0 -2px 0 #EFF2F2;
+}
+
+/*Логотиа*/
+.header__logo {
+    position: relative;
+    width: 51px;
+    height: 36px;
+    left: 120px;
+}
+
+/* Бургер меню */
+.header__burger-menu {
+    display: none;
+    position: relative;
+    z-index: 1000;
+}
+
+/* Список бургер меню */
+.header__burger-menu-list {
+    display: none;
+}
+
+/* Иконка бургер-меню */
+.header__burger-menu-icon {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+}
+
+/* Список бургер-меню */
+.header__burger-menu-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+    list-style: none;
+    width: 200px;
+    z-index: 1000;
+}
+
+/* Активное бургер меню */
+.header__burger-menu-list--active {
+    display: flex;
+    flex-direction: column;
+}
+
+/*Элемент списка бургер-меню */
+.header__burger-menu-item {
+    padding: 10px 20px;
+}
+
+/*Ссылки в элементе бургер-меню */
+.header__burger-menu-link {
+    text-decoration: none;
+    color: #333333;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+/*Меню*/
+.header__menu {
+    position: relative;
+    font-weight: 400;
+    width: 704px;
+    left: 222px;
+}
+
+/*Список в меню*/
+.header__menu-list {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+/*Элемент списка меню*/
+.header__menu-item {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 114%;
+    letter-spacing: 0.25px;
+    gap: 0;
+}
+
+/*Ссылки в элементе меню*/
+.header__menu-link {
+    text-decoration: none;
+    color: #333333;
+    height: 16px;
+}
+
+/*Кнопка*/
+.header__button {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    width: 230px;
+    left: 336px;
+    height: 48px;
+    background: #E3F5F5;
+    border: none;
+    border-radius: 4px;
+}
+
+/*Текст кнопки*/
+.header__button-text {
+    width: 190px;
+    height: 20px;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 20px;
+    text-align: center;
+    color: #03B2A5;
+}
+
+/*Раскрывающийся список в меню*/
+.dropdown-list {
+    width: 109px;
+    height: 16px;
+    gap: 8px;
+}
+
+/* Каретка */
+.caret {
+    width: 12px;
+    height: 6px;
+    background-image: url('../images/icons/caret.svg');
+}
+
+/*Тело*/
+.main {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+    min-width: 1440px;
+    height: 100%;
+}
+
+/*Навигация - Хлебные крошки*/
+.breadcrumb {
+    display: flex;
+    position: relative;
+    font-weight: 400;
+    width: 110px;
+    height: 18px;
+    margin-top: 16px;
+    left: 126px;
+}
+
+/*Список элементов навигации*/
+.breadcrumb__list {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+/*Элемент навигации*/
+.breadcrumb__item {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: center;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0.25px;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+/*Модификатор предыдущего элемента*/
+.breadcrumb__item--previous {
+    height: 18px;
+    gap: 4px;
+}
+
+/*Модификатор текущего элемента*/
+.breadcrumb__item--current {
+    height: 18px;
+    gap: 4px;
+}
+
+/*Ссылка в навигации */
+.breadcrumb__link {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #333333B2;
+    height: 18px;
+}
+
+/* Блок блог*/
+.blog {
+    position: relative;
+    width: 1200px;
+    margin: 48px auto 0 auto;
+}
+
+/* Заголовок блога*/
+.blog-title {
+    display: flex;
+    position: relative;
+    width: 600px;
+    gap: 0;
+    font-style: normal;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 56px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #333333;
+}
+
+/* Теги */
+.blog__tags-buttons {
+    display: flex;
+    position: relative;
+    margin-top: 32px;
+    gap: 8px;
+}
+
+/* Ширина блока тегов */
+.blog__tags-buttons--width {
+    width: 1181px;
+    flex-wrap: wrap;
+}
+
+/* Тэг */
+.blog__tags-buttons-tag {
+    display: flex;
+    position: relative;
+    height: 32px;
+    padding: 6px 7px 6px 7px;
+    gap: 4px;
+    background: rgba(255, 255, 255, 0.7);
+    box-sizing: border-box;
+    border: 1px solid #C1C5CD;
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    z-index: 10;
+}
+
+/* Активный тэг */
+.blog__tags-buttons-tag--active {
+    display: flex;
+    position: relative;
+    border: 2px solid #16C8BB;
+}
+
+/* Блоки */
+.blog__blocks {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    margin-top: 24px;
+    gap: 24px
+}
+
+/* Большой блок */
+.blog__blocks--big {
+    display: grid;
+    position: relative;
+    width: 1200px;
+    grid-gap: 24px;
+    grid-template-columns: repeat(auto-fill, minmax(588px, 1fr));
+    height: 100%;
+}
+
+/* Маленький блок */
+.blog__blocks--small {
+    display: grid;
+    position: relative;
+    width: 1200px;
+    grid-gap: 24px;
+    grid-template-columns: repeat(auto-fill, minmax(384px, 1fr));
+    grid-template-rows: repeat(auto-fill, minmax(475px, 1fr));
+    height: 100%;
+}
+
+/* Большой пост */
+.blog__card--big {
+    width: 588px;
+    border-radius: 16px;
+    gap: 0;
+}
+
+/* Маленький пост */
+.blog__card--small {
+    width: 384px;
+    border-radius: 16px;
+    gap: 0;
+}
+
+/* Изображения поста */
+.blog__card-images {
+    display: flex;
+    position: relative;
+    height: 260px;
+    margin-top: -1px;
+    gap: 0;
+    overflow: hidden;
+    clip-path: inset(0 0 0 0);
+}
+
+/* Изображение поста */
+.blog__card-image {
+    position: absolute;
+    margin: 0 auto;
+    width: 101%;
+    height: 100%;
+    object-position: 0 75%;
+    object-fit: cover;
+
+}
+
+/* Большое изображение поста */
+.blog__blocks-card-image--big {
+    width: 588px;
+    border-radius: 16px 16px 0 0;
+}
+
+/* Маленькое изображение поста */
+.blog__blocks-card-image--small {
+    width: 385px;
+    border-radius: 16px 16px 0 0;
+}
+
+/* Тэги в посте */
+.blog__card-tags {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    justify-content: flex-end;
+    margin-top: 8px;
+    left: 8px;
+}
+
+/* Тексты в посте */
+.blog__card-texts {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: -1px;
+    gap: 0;
+    outline: 1px solid #DEDEDE;
+    background: white;
+}
+
+/* Тексты в большом посте */
+.blog__card-texts--big {
+    border-radius: 0 0 16px 16px;
+    width: 588px;
+    min-height: 240px;
+}
+
+/* Тексты в маленьком посте */
+.blog__card-texts--small {
+    border-radius: 0 0 16px 16px;
+    width: 384px;
+    height: 216px;
+}
+
+/* Превью текста */
+.blog__card-preview {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    justify-content: flex-start;
+    left: 16px;
+    margin-top: 16px;
+    gap: 8px;
+}
+
+/* Превью текста в большом посте */
+.blog__card-preview--big {
+    width: 556px;
+}
+
+/* Превью текста в маленьком посте */
+.blog__card-preview--small {
+    width: 352px;
+}
+
+/* Описание */
+.blog__card-description {
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+/* Ширина описания в большом посте */
+.blog__card-description--big {
+    width: 556px;
+}
+
+/* Ширина описания в маленьком посте */
+.blog__card-description--small {
+    width: 352px;
+}
+
+/* Заголовок */
+.blog__card-description-title {
+    display: flex;
+    font-style: normal;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 26px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #333333;
+}
+
+/* Заголовок в большом посте */
+.blog__card-description-title--big {
+    width: 556px;
+}
+
+/* Заголовок в маленьком посте */
+.blog__card-description-title--small {
+    width: 352px;
+}
+
+/* Текст поста */
+.blog__card-text {
+    display: flex;
+    height: 40px;
+    gap: 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #333333;
+}
+
+/* Текст поста в большом блоке */
+.blog__card-text--big {
+    width: 556px;
+}
+
+/* Текст поста в маленьком блоке */
+.blog__card-text--small {
+    width: 352px;
+}
+
+/* Дата публикации поста */
+.blog__card-publication-date {
+    display: flex;
+    position: relative;
+    width: 70px;
+    height: 18px;
+    top: -16px;
+    left: 16px;
+    gap: 0;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0.25px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #868686;
+}
+
+/* Фон блога */
+.blog-background {
+    position: absolute;
+    margin-top: 401px;
+    width: 1440px;
+    height: 672px;
+    gap: 0;
+    background-image: url('../images/background/bg-blog.svg');
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+/* Кнопка ещё */
+.more {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-weight: 700;
+    width: 182px;
+    height: 48px;
+    margin-top: 48px;
+    left: 629px;
+    padding: 12px 16px;
+    gap: 8px;
+    border: none;
+    border-radius: 4px;
+    background: #35B3A9;
+    color: white;
+}
+
+.content {
+    display: flex;
+    position: relative;
+    width: 1200px;
+    margin: 48px auto 0 auto;
+    gap: 228px;
+    border-bottom: 1px solid #DEDEDE;
+}
+
+/*Статья*/
+.article {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 690px;
+    gap: 24px;
+}
+
+/* Блок Заголовок статьи */
+.article__header {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Заголовок статьи */
+.article__header-title {
+    position: relative;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    color: #333333;
+}
+
+/* Автор статьи */
+.article__author {
+    display: flex;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0.25px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #494949;
+    width: 352px;
+}
+
+/* Главное фото статьи */
+.article__main-image {
+    width: 100%;
+    height: 331px;
+    object-fit: cover;
+}
+
+/* Содержание статьи */
+.article__contents {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    font-weight: 500;
+    width: 588px;
+    gap: 16px;
+}
+
+/* Заголовок содержания статьи */
+.article__contents-title {
+    display: flex;
+    width: 111px;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+}
+
+/* Список элементов содержания статьи */
+.article__contents-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 588px;
+}
+
+/* Подсписки элементов содержания статьи */
+.article__contents-sublist {
+    align-self: stretch;
+}
+
+/* Элемент списка содержания статьи */
+.article__contents-item {
+    margin-left: 24px;
+}
+
+/* Ссылка в содержании статьи */
+.article__contents-link {
+    width: 556px;
+    height: 48px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-decoration-line: underline;
+    color: #333333;
+}
+
+/*Маркер списка элементов содержания статьи*/
+.article__contents, li::marker {
+    font-size: 24px;
+    color: #03B2A5;
+}
+
+/*Отключение маркера списка элементов содержания статьи на всю глубину*/
+.article__contents-list-marker--none * {
+    list-style-type: none;
+}
+
+/*Раздел статьи*/
+.article__section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    width: 690px;
+    gap: 16px;
+}
+
+/* Заголовок раздела статьи */
+.article__section-title {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    color: #333333;
+}
+
+/* Текст раздела статьи */
+.article__section-text {
+    width: 690px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+}
+
+/* Список раздела статьи */
+.article__section-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0;
+    padding: 0;
+}
+
+/*Элемент списка раздела статьи*/
+.article__section-item {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+    margin-left: 24px;
+}
+
+/*Раздел цитата*/
+.article__quote {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+    gap: 8px;
+    position: relative;
+    border-radius: 16px;
+}
+
+/*Текст цитаты*/
+.article__quote-text {
+    position: relative;
+    width: 642px;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+    margin-top: 16px;
+}
+
+/*Автор цитаты*/
+.article__quote-author {
+    width: 256px;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+}
+
+/*Фон блока цитаты*/
+.article__quote-background {
+    display: flex;
+    position: absolute;
+    gap: 0;
+    background-image: url('../images/background/bg-quote.svg');
+    background-size: cover;
+    background-position: center;
+    width: 55.78px;
+    height: 36px;
+    margin-top: 6px;
+}
+
+/*Блок Изображение*/
+.article__figure {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0;
+    gap: 16px;
+    position: relative;
+}
+
+/*Изображение*/
+.article__figure-image {
+    max-width: 100%;
+    width: 690px;
+    height: 331px;
+    object-fit: cover;
+}
+
+/*Подпись к изображению*/
+.article__figure-image-caption {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 130%;
+    letter-spacing: 0.25px;
+    color: #868686;
+}
+
+/*Раздел комментарий*/
+.article__comment {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    width: 691px;
+    height: 168px;
+}
+
+/*Текст комментария*/
+.article__comment-text {
+    position: relative;
+    width: 485px;
+    left: 102px;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: #333333;
+    margin-top: 36px;
+}
+
+/*Фон блока комментарий*/
+.article__comment-background {
+    position: absolute;
+    max-width: 100%;
+    gap: 0;
+    background-image: url('../images/background/bg-comment.svg');
+    background-size: cover;
+    background-position: center;
+    width: 240px;
+    height: 168px;
+    left: calc(50% - 240px / 2);
+}
+
+/*Блок в ряд*/
+.article__block--row {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
+
+/*Блок в столбец*/
+.article__block--column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/*Изображение в блоке в ряд*/
+.article__block-image--row {
+    width: 281px;
+    object-fit: cover;
+}
+
+/* Изображение в блоке в столбец*/
+.article__block-image--column {
+    width: 333px;
+    height: 235px;
+    object-fit: cover;
+}
+
+/*Текст в блоке в ряд*/
+.article__block-text--row {
+    width: 385px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+}
+
+/*Текст в блоке в столбец*/
+.article__block-text--column {
+    width: 333px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+}
+
+/*Фото улыбающейся женщины*/
+.smiling-woman {
+    height: 380px;
+}
+
+/* Фото объединенных рук */
+.united-hands {
+    height: 174px;
+}
+
+/*Блок упражнение*/
+.article__exercise {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 24px;
+    border-radius: 16px;
+}
+
+/* Заголовок блока упражнение */
+.article__exercise-title {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+}
+
+/* Текст блока упражнение */
+.article__exercise-text {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+}
+
+/*Блок с разделительной линией*/
+.article__dividing-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*Фон блока с разделительной линией*/
+.article__dividing-line-background {
+    display: flex;
+    background-image: url('../images/background/bg-dividing-line.svg');
+    background-size: cover;
+    background-position: center;
+    width: 178.75px;
+    height: 32px;
+}
+
+/*Блок списка тегов*/
+.article__tags {
+    margin-bottom: 36px;
+}
+
+/*Список тегов*/
+.article__tags-list {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+/*Элементы списка*/
+.article__tags-item {
+    list-style: none;
+}
+
+/*Псевдоэлементы*/
+.article__tags-item:nth-child(1)::before {
+    margin: 0;
+    width: 0;
+    height: 0;
+}
+
+.article__tags-item:nth-child(5n)::before {
+    margin: 0;
+    width: 0;
+    height: 0;
+}
+
+.article__tags-item::before {
+    content: "";
+    display: inline-block;
+    width: 2px;
+    height: 2px;
+    border-radius: 50%;
+    background-color: #494949;
+    margin-right: 8px;
+    margin-left: 8px;
+    margin-bottom: 3px;
+}
+
+/*Ссылка*/
+.article__tags-link {
+    text-decoration: none;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+
+    color: #2963A3;
+}
+
+
+/* Реклама */
+.ads {
+    width: 282px;
+}
+
+/* Рекламные карточки */
+.ads__cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(282px, 1fr));
+    grid-template-rows: repeat(auto-fill, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* Рекламная карточка */
+.ads__card {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    width: 282px;
+    border-radius: 16px;
+}
+
+/* Блок рекламной карточки */
+.ads__card-block {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px;
+}
+
+/* Кнопка подробнее */
+.ads__card-block-button-details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #FFFFFF;
+    width: 100%;
+    height: 48px;
+    border-radius: 4px;
+    border: none;
+    background: #35B3A9;
+}
+
+/* Карточка сервиса Qlick */
+.service-click {
+    background: #E6F0FD;
+}
+
+/* Блок карточки сервиса Qlick */
+.service-click-block {
+    width: 234px;
+    gap: 24px;
+}
+
+/* Фон карточки сервиса Qlick */
+.service-click-background {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    width: 257px;
+    height: 206px;
+    overflow: hidden;
+}
+
+.service-click-background--front {
+    display: flex;
+    position: absolute;
+    background-size: cover;
+    width: 257px;
+    margin-top: 18px;
+    z-index: 2;
+}
+
+.service-click-background--back {
+    display: flex;
+    position: absolute;
+    background-image: url('../images/background/bg-service-click.svg');
+    background-size: cover;
+    background-position: center;
+    width: 152.74px;
+    height: 132.15px;
+    bottom: 64px;
+    z-index: 1;
+}
+
+/* Заголовок карточки сервиса Qlick */
+.service-click-title {
+    width: 234px;
+    height: 48px;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 24px;
+    text-align: center;
+    color: #333333;
+}
+
+/* Текст карточки сервиса Qlick */
+.service-click-text {
+    width: 234px;
+    height: 100px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    color: #333333;
+    align-self: stretch;
+}
+
+/* Карточка Психолог */
+.psychologist {
+    outline: 1px solid #DEDEDE;
+}
+
+/* Блок карточки Психолог */
+.psychologist-block {
+    width: 250px;
+    gap: 16px;
+}
+
+/* Человек */
+.psychologist__person {
+    display: flex;
+    position: relative;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Аватар */
+.psychologist__person-avatar {
+    margin: 0 auto;
+}
+
+/* Фото на аватар */
+.psychologist__person-avatar-image {
+    border-radius: 50%;
+    overflow: hidden;
+    width: 120px;
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+}
+
+/* Информация о человеке */
+.psychologist__person-info {
+    width: 100%;
+}
+
+/* Информация о сотруднике */
+.psychologist__person-info-employee {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* Имя */
+.psychologist__person-info-employee-name {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+    color: #333333;
+}
+
+/* Должность */
+.psychologist__person-info-employee-position {
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: #333333;
+    align-self: stretch;
+}
+
+/* Строка */
+.psychologist__person-info-employee--row {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* Опыт и возраст */
+.psychologist__person-info-employee-experience, .psychologist__person-info-employee-age {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #A2A7B1;
+}
+
+/* Разделительная линия */
+.psychologist__dividing-line {
+    border-bottom: 1px solid #DEDEDE;
+    padding-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Описание */
+.psychologist__person-info-description {
+    display: flex;
+    width: 100%;
+    gap: 8px;
+    flex-direction: column;
+}
+
+/* Заголовок */
+.psychologist__person-info-description-title {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+}
+
+/* Список */
+.psychologist__person-info-description-list {
+    display: flex;
+    flex-direction: column;
+    padding-left: 24px;
+    gap: 4px;
+}
+
+/* Элемент списка */
+.psychologist__person-info-description-item {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #333333;
+}
+
+/* Маркер */
+.psychologist__person-info-description-item::marker {
+    font-size: 24px;
+    color: #03B2A5;
+}
+
+/* Тэги */
+.psychologist__person-tags {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    position: absolute;
+    height: 56px;
+    left: -8px;
+    top: -8px;
+}
+
+/* Элемент */
+.psychologist__person-tags-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0 6px;
+    gap: 4px;
+    background: rgba(243, 244, 248, 0.7);
+    border-radius: 6px;
+}
+
+/* Текст элемента */
+.psychologist__person-tags-text {
+    height: 24px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.25px;
+    color: #333333;
+}
+
+/* Карточка Дарите заботу */
+.give-care {
+    height: 292px;
+    background-color: #2963A3;
+    overflow: hidden;
+}
+
+/* Заголовок */
+.give-care-title {
+    position: absolute;
+    width: 234px;
+    height: 80px;
+    top: 60px;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 40px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+/* Фон подарок */
+.give-care__gifts-background {
+    background-image: url('../images/background/bg-gifts.svg');
+}
+
+/* Позиция фона подарок */
+.give-care__gifts-background--position {
+    position: absolute;
+    width: 281px;
+    height: 192px;
+    left: 2px;
+    top: 0;
+}
+
+/* Голубой подарок */
+.give-care__gifts-blue {
+    background-image: url('../images/background/gifts-blue.svg');
+}
+
+/* Позиция голубого подарка */
+.give-care__gifts-blue--position {
+    position: absolute;
+    width: 167px;
+    height: 159px;
+    left: 104px;
+    top: 152px;
+    mix-blend-mode: normal;
+}
+
+/* Желтый подарок */
+.give-care__gifts-yellow {
+    background-image: url('../images/background/gifts-yellow.svg');
+}
+
+/* Позиция желтого подарка */
+.give-care__gifts-yellow--position {
+    position: absolute;
+    width: 136px;
+    height: 146px;
+    top: 180px;
+    left: 0;
+}
+
+/* Красный подарок */
+.give-care__gifts-red {
+    background-image: url('../images/background/gifts-red.svg');
+}
+
+/* Позиция красного подарка */
+.give-care__gifts-red--position {
+    position: absolute;
+    width: 106px;
+    height: 120px;
+    left: 176px;
+    top: 216px;
+}
+
+/* Карточка покупки курск видесессий */
+.video-sessions {
+    height: 292px;
+    overflow: hidden;
+    outline: 1px solid #DEDEDE;
+}
+
+/* Блок */
+.video-sessions__block {
+    align-items: flex-start;
+    width: 218px;
+    margin: 32px;
+    gap: 16px;
+}
+
+/* Заголовки */
+.video-sessions__block-title {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.video-sessions__block-title h3 {
+    display: flex;
+    align-items: flex-end;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    color: #2963A3;
+}
+
+.video-sessions__block-title h4 {
+    display: flex;
+    align-items: flex-end;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 26px;
+    color: #2963A3;
+}
+
+/* Текст */
+.video-sessions__block-text {
+    width: 196px;
+    height: 80px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #011632;
+}
+
+/* Заголовок цены */
+.video-sessions__block-title-price {
+    display: flex;
+    align-items: flex-end;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    color: #333333;
+}
+
+/* Кнопка купить */
+.video-sessions__block-button {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 16px;
+    gap: 8px;
+    border: none;
+    color: #FFFFFF;
+    width: 108px;
+    height: 48px;
+    background: #35B3A9;
+    border-radius: 4px;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+}
+
+/* Открытка голубая*/
+.video-sessions__block-postcard-blue {
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url('../images/background/postcard-blue.png');
+}
+
+/* Позиция голубой открытки */
+.video-sessions__block-postcard-blue--position {
+    box-sizing: border-box;
+    position: absolute;
+    width: 137px;
+    height: 121px;
+    left: 176px;
+    top: 224px;
+}
+
+/* Открытка красная*/
+.video-sessions__block-postcard-red {
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url('../images/background/postcard-red.png');
+}
+
+/* Позиция красной открытки */
+.video-sessions__block-postcard-red--position {
+    box-sizing: border-box;
+    position: absolute;
+    width: 112px;
+    height: 106px;
+    left: 144px;
+    top: 208px;
+}
+
+/* Блок отклик о проблеме */
+.report-problem {
+    display: flex;
+    position: relative;
+    margin-top: 64px;
+}
+
+/* Форма */
+.report-problem__form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+    position: relative;
+    width: 348px;
+    height: 280px;
+    left: 120px;
+}
+
+/* Заголовок формы */
+.report-problem__form-title {
+    width: 348px;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    color: #333333;
+}
+
+/* Текст формы */
+.report-problem__form-text {
+    width: 327px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    color: #333333;
+}
+
+/* Кнопка формы */
+.report-problem__form-button {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    padding: 20px 24px;
+    gap: 10px;
+    width: 238px;
+    height: 60px;
+    background: #16C8BB;
+    border-radius: 4px;
+    border: none;
+    color: white;
+}
+
+/* Фоновое изображение */
+.report-problem__image {
+    display: flex;
+    background-image: url('../images/background/bg-psychologists.svg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Позиция фонового изображения */
+.report-problem__image--position {
+    position: absolute;
+    width: 520px;
+    height: 330px;
+    left: 771px;
+}
+
+/* Подвал */
+.footer {
+    display: flex;
+    position: relative;
+    width: 1440px;
+    height: 302px;
+    gap: 0;
+    background: #2963A3;
+    margin-top: 96px;
+}
+
+/* Блок с внутренними элементами*/
+.footer__inner {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 61px;
+    position: absolute;
+    width: 1200px;
+    height: 184px;
+    left: 120px;
+    margin-top: 40px;
+}
+
+/* Меню */
+.footer__menu {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 93px;
+    margin: 0 auto;
+    width: 310px;
+    height: 184px;
+}
+
+/* Список меню */
+.footer__menu-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    width: 111px;
+    height: 184px;
+}
+
+/* Элемент списка меню */
+.footer__menu-item {
+    width: 112px;
+    height: 24px;
+    list-style-type: none;
+}
+
+/* Ссылка элемента списка меню */
+.footer__menu-link {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* Подписки */
+.footer__subscription {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 0 auto;
+    width: 486px;
+    height: 170px;
+}
+
+/* Форма подписок */
+.footer__subscription-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 384px;
+    height: 108px;
+}
+
+/* Заголовок формы подписок */
+.footer__subscription-form-title {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 356px;
+    height: 52px;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 26px;
+    color: #FFFFFF;
+}
+
+/* Форма отправки email */
+.footer__subscription-form-subscribe {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    width: 384px;
+    height: 48px;
+    outline: 1px solid rgba(157, 157, 157, 0.2);
+    border-radius: 4px;
+}
+
+/* Инпут */
+.footer__subscription-form-subscribe-input {
+    position: relative;
+    height: 44px;
+    outline: 2px solid white;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #9D9D9D;
+    flex: 1;
+    padding: 0 16px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+}
+
+.footer__subscription-form-subscribe-input::placeholder {
+    position: absolute;
+    height: 20px;
+    left: 16px;
+    right: 52px;
+    top: 14px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #9D9D9D;
+}
+
+.footer__subscription-form-subscribe-input:focus-visible {
+    box-sizing: border-box;
+    outline: 2px solid #16C8BB;
+    border-radius: 4px 0 0 4px;
+}
+
+/* Кнопка отправки */
+.footer__subscription-form-subscribe-button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 14px 20px;
+    gap: 10px;
+    width: 64px;
+    height: 48px;
+    background: #16C8BB;
+    border-radius: 4px;
+    border: none;
+    justify-content: flex-end;
+    position: relative;
+}
+
+/* Описание */
+.footer__description {
+    width: 486px;
+    height: 54px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0.25px;
+    color: #FFFFFF;
+    opacity: 0.7;
+}
+
+/* Контакты */
+.footer__contacts {
+    margin: 0 auto;
+    width: 221px;
+    height: 122px;
+    flex: none;
+    order: 2;
+    flex-grow: 0;
+}
+
+/* Блок социальные сети */
+.footer__contacts-social-networks {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 8px;
+    width: 176px;
+    height: 32px;
+    margin-top: 90px;
+}
+
+/* Ссылки на социальные сети */
+.footer__contacts-social-networks-link {
+    width: 32px;
+    height: 32px;
+}
+
+/* Разделительная линия футера */
+.footer__dividing-line {
+    position: absolute;
+    height: 1px;
+    left: 8.33%;
+    right: 8.33%;
+    margin-top: 248px;
+    bottom: 17.55%;
+    background: #9D9D9D;
+    opacity: 0.3;
+}
+
+/* Блок с информацией */
+.footer__info {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 48px;
+    position: absolute;
+    width: 563px;
+    height: 20px;
+    left: 120px;
+    margin-top: 265px;
+}
+
+/* Ссылки блока с информацией */
+.footer__info-link {
+    height: 20px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #FFFFFF;
+    opacity: 0.7;
+    text-decoration: none;
+}
+
+/* Курсор при наведении */
+.pointer {
+    cursor: pointer;
+}
+
+/*Цвета фона*/
+.color-scheme__bg--light-yellow {
+    background: #FEFAEC;
+}
+
+.color-scheme__bg--light-peach {
+    background: #FFF3EB;
+}
+
+.color-scheme__bg--light-green {
+    background: #03B2A51A;
+}
+
+.color-scheme__bg--light-blue {
+    background: #F3F7FE;
+}
+
+/* Фон */
+.background {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Большое фоновое изображение */
+.background-object--large {
+    position: absolute;
+    width: 216px;
+    height: 606px;
+    top: 45.07%;
+    background-image: url('../images/background/bg-large-object.svg');
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+/* Маленькое фоновое изображение */
+.background-object--small {
+
+    position: absolute;
+    width: 58px;
+    height: 192px;
+    top: 94.9%;
+    background-image: url('../images/background/bg-small-object.svg');
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+/* Стрелка */
+.arrow {
+    width: 16px;
+    height: 16px;
+    background-image: url('../images/icons/arrow.svg');
+}
+
+/* Smiling Face */
+.smiling-face {
+    width: 20px;
+    height: 20px;
+    background-image: url('../images/smiles/smiling-face.svg');
+}
+
+/* Unicorn */
+.unicorn {
+    width: 20px;
+    height: 20px;
+    background-image: url('../images/smiles/unicorn.svg');
+}
+
+/* Отправить */
+.send {
+    width: 19.46px;
+    height: 21.31px;
+    background-image: url('../images/icons/send.svg');
+}
+
+/* Сколково */
+.skolkovo {
+    position: absolute;
+    /*position: relative;*/
+    width: 221px;
+    height: 50px;
+    margin-top: 0;
+    /*top: 0px;*/
+    background-image: url('../images/icons/skolkovo.svg');
+}
+
+/* Вконтакте */
+.vk {
+    background-image: url('../images/icons/vk.svg');
+}
+
+/* Телеграм */
+.telegram {
+    background-image: url('../images/icons/telegram.svg');
+}
+
+/* Твиттер */
+.twitter {
+    background-image: url('../images/icons/twitter.svg');
+}
+
+/* Дзен */
+.dzen {
+    background-image: url('../images/icons/dzen.svg');
+}
+
+/* Картинка затмение */
+.eclipse {
+    display: flex;
+    width: 5px;
+    height: 4px;
+    background-image: url('../images/icons/ellipse.svg');
+}
+
+/* Стили для iPhone SE */
+@media only screen and (min-width: 320px) and (max-width: 568px) and (-webkit-min-device-pixel-ratio: 2) {
+    .container {
+        width: 320px;
+    }
+
+    /*Шапка*/
+    .header {
+        width: 320px;
+        height: 56px;
+    }
+
+    /*Логотип*/
+    .header__logo {
+        left: 16px;
+        height: 34px;
+    }
+
+    /*Меню*/
+    .header__menu {
+        display: none;
+    }
+
+    /*Кнопка*/
+    .header__button {
+        display: none;
+    }
+
+    /* Бургер меню */
+    .header__burger-menu {
+        display: flex;
+        position: relative;
+        left: 224px;
+    }
+
+    /*Тело*/
+    .main {
+        min-width: 320px;
+    }
+
+    /*Навигация - Хлебные крошки*/
+    .breadcrumb {
+        left: 16px;
+    }
+
+    /*Модификатор текущего элемента*/
+    .breadcrumb__item--current {
+        max-width: 136px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------БЛОГ------------------------- */
+    /* ------------------------------------------------------ */
+    /* Блок блог*/
+    .blog {
+        width: 320px;
+        margin: 32px auto 0 16px;
+        gap: 16px;
+    }
+
+    /* Заголовок блога */
+    .blog-title {
+        width: 288px;
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    /* Ширина блока тегов */
+    .blog__tags-buttons--width {
+        width: 303px;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+
+    /* Скрол без полосы прокрутки */
+    .blog__tags-buttons--width::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* Тэг */
+    .blog__tags-buttons-tag {
+        white-space: nowrap;
+    }
+
+    /* Большой блок */
+    .blog__blocks--big {
+        width: 288px;
+        grid-template-columns: repeat(auto-fill, minmax(288px, 1fr));
+    }
+
+    /* Маленький блок */
+    .blog__blocks--small {
+        width: 288px;
+        grid-template-columns: repeat(auto-fill, minmax(288px, 1fr));
+        grid-template-rows: repeat(auto-fill, minmax(484px, 1fr));
+    }
+
+    /* Большой пост */
+    .blog__card--big {
+        width: 288px;
+    }
+
+    /* Маленький пост */
+    .blog__card--small {
+        width: 288px;
+    }
+
+    /* Изображение поста */
+    .blog__card-image {
+        object-position: 50% 75%;
+    }
+
+    /* Большое изображение поста */
+    .blog__blocks-card-image--big {
+        width: 288px;
+        height: 206px;
+    }
+
+    /* Маленькое изображение поста */
+    .blog__blocks-card-image--small {
+        width: 288px;
+        height: 206px;
+    }
+
+    /* Тексты в большом посте */
+    .blog__card-texts--big {
+        width: 288px;
+        min-height: 300px;
+    }
+
+    /* Тексты в маленьком посте */
+    .blog__card-texts--small {
+        width: 288px;
+        min-height: 300px;
+    }
+
+    /* Превью текста в большом посте */
+    .blog__card-preview--big {
+        width: 256px;
+    }
+
+    /* Превью текста в маленьком посте */
+    .blog__card-preview--small {
+        width: 256px;
+    }
+
+    /* Ширина описания в большом посте */
+    .blog__card-description--big {
+        width: 256px;
+    }
+
+    /* Ширина описания в маленьком посте */
+    .blog__card-description--small {
+        width: 256px;
+    }
+
+    /* Заголовок */
+    .blog__card-description-title--big {
+        width: 256px;
+    }
+
+    /* Заголовок в маленьком посте */
+    .blog__card-description-title--small {
+        width: 256px;
+    }
+
+    /* Текст поста в большом блоке */
+    .blog__card-text--big {
+        width: 256px;
+    }
+
+    /* Текст поста в маленьком блоке */
+    .blog__card-text--small {
+        width: 256px;
+    }
+
+    /* Фон блога */
+    .blog-background {
+        display: none;
+    }
+
+    /* Кнопка ещё */
+    .more {
+        left: 69px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------СТАТЬЯ------------------------- */
+    /* ------------------------------------------------------ */
+    .content {
+        width: 320px;
+        margin: 32px auto 0 16px;
+        gap: 16px;
+        flex-direction: column;
+        border: none
+    }
+
+    /*Статья*/
+    .article {
+        width: 288px;
+        gap: 24px;
+    }
+
+    /* Заголовок статьи */
+    .article__header-title {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    /* Автор статьи */
+    .article__author {
+        width: 288px;
+    }
+
+    /* Главное фото статьи */
+    .article__main-image {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+
+    /* Содержание статьи */
+    .article__contents {
+        width: 288px;
+    }
+
+    /* Список элементов содержания статьи */
+    .article__contents-list {
+        width: 288px;
+        gap: 8px;
+    }
+
+    /*Раздел статьи*/
+    .article__section {
+        width: 288px;
+    }
+
+    /* Заголовок раздела статьи */
+    .article__section-title {
+        font-size: 18px;
+        line-height: 26px;
+    }
+
+    /* Текст раздела статьи */
+    .article__section-text {
+        width: 288px;
+    }
+
+    /*Текст цитаты*/
+    .article__quote-text {
+        width: 256px;
+    }
+
+    /*Изображение*/
+    .article__figure-image {
+        width: 288px;
+        height: 160px;
+    }
+
+    /*Раздел комментарий*/
+    .article__comment {
+        width: 288px;
+        height: 176px;
+    }
+
+    /*Текст комментария*/
+    .article__comment-text {
+        width: 288px;
+        margin-top: 8px;
+        left: 0;
+    }
+
+    /*Блок в ряд*/
+    .article__block--row {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /*Изображение в блоке в ряд*/
+    .article__block-image--row {
+        width: 288px;
+    }
+
+    /* Изображение в блоке в столбец*/
+    .article__block-image--column {
+        width: 288px;
+    }
+
+    /*Текст в блоке в ряд*/
+    .article__block-text--row {
+        width: 288px;
+    }
+
+    /*Текст в блоке в столбец*/
+    .article__block-text--column {
+        width: 288px;
+    }
+
+    .article__tags {
+        display: none;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------РЕКЛАМА------------------------ */
+    /* ------------------------------------------------------ */
+    /* Реклама */
+    .ads {
+        width: 288px;
+    }
+
+    /* Рекламные карточки */
+    .ads__cards {
+        grid-template-columns: repeat(auto-fill, minmax(288px, 1fr));
+        grid-template-rows: repeat(auto-fill, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    /* Рекламная карточка */
+    .ads__card {
+        width: 288px;
+    }
+
+    /* Блок карточки сервиса Qlick */
+    .service-click-block {
+        width: 239px;
+        gap: 16px;
+    }
+
+    /* Заголовок карточки сервиса Qlick */
+    .service-click-title {
+        width: 239px;
+        height: 54px;
+    }
+
+    /* Текст карточки сервиса Qlick */
+    .service-click-text {
+        width: 239px;
+        height: 100px;
+    }
+
+    /* Блок карточки Психолог */
+    .psychologist-block {
+        width: 250px;
+    }
+
+    /* Карточка Дарите заботу */
+    .give-care {
+        height: 288px;
+    }
+
+    /* Заголовок */
+    .give-care-title {
+        width: 253px;
+    }
+
+    /* Позиция голубого подарка */
+    .give-care__gifts-blue--position {
+        background-size: contain;
+        background-position: center;
+        width: 190px;
+        height: 159px;
+        left: 147px;
+        top: 129px;
+    }
+
+    /* Позиция желтого подарка */
+    .give-care__gifts-yellow--position {
+        background-size: contain;
+        background-position: center;
+        width: 163px;
+        height: 134px;
+        top: 154px;
+        left: 18px;
+    }
+
+    /* Позиция красного подарка */
+    .give-care__gifts-red--position {
+        background-size: contain;
+        background-position: center;
+        width: 136px;
+        height: 96px;
+        top: 192px;
+        left: 221px;
+    }
+
+    /* Карточка покупки курск видесессий */
+    .video-sessions {
+        height: 254px;
+    }
+
+    /* Блок */
+    .video-sessions__block {
+        width: 254px;
+        margin: 0;
+        gap: 8px;
+    }
+
+    /* Текст */
+    .video-sessions__block-text {
+        width: 254px;
+        height: 60px;
+    }
+
+    /* Позиция голубой открытки */
+    .video-sessions__block-postcard-blue--position {
+        width: 137px;
+        height: 121px;
+        top: 174px;
+        left: 168px;
+    }
+
+    /* Позиция красной открытки */
+    .video-sessions__block-postcard-red--position {
+        width: 144px;
+        height: 121px;
+        top: 145px;
+        left: 123px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* ------------------ОТКЛИК О ПРОБЛЕМЕ------------------- */
+    /* ------------------------------------------------------ */
+    /* Блок отклик о проблеме*/
+    .report-problem {
+        display: none;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------ПОДВАЛ------------------------- */
+    /* ------------------------------------------------------ */
+    /* Подвал */
+    .footer {
+        position: relative;
+        display: grid;
+        justify-content: center;
+        grid-template-rows: auto auto auto;
+        width: 320px;
+        height: 746px;
+    }
+
+    /* Блок с внутренними элементами*/
+    .footer__inner {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: 1fr auto auto;
+        align-items: flex-start;
+        gap: 31px;
+        position: relative;
+        height: 184px;
+        left: 0;
+        margin-top: 40px;
+        grid-row: 1;
+    }
+
+    /* Меню */
+    .footer__menu {
+        width: 288px;
+        gap: 66px;
+    }
+
+    /* Подписки */
+    .footer__subscription {
+        width: 288px;
+    }
+
+    /* Форма подписок */
+    .footer__subscription-form {
+        width: 288px;
+    }
+
+    /* Заголовок формы подписок */
+    .footer__subscription-form-title {
+        width: 288px;
+    }
+
+    /* Форма отправки email */
+    .footer__subscription-form-subscribe {
+        width: 288px;
+    }
+
+    /* Описание */
+    .footer__description {
+        width: 288px;
+    }
+
+    /* Контакты */
+    .footer__contacts {
+        width: 288px;
+    }
+
+    /* Блок социальные сети */
+    .footer__contacts-social-networks {
+        margin-top: 70px;
+    }
+
+    /* Разделительная линия футера */
+    .footer__dividing-line {
+        left: 20px;
+        right: 20px;
+        bottom: 47%;
+        grid-row: 2;
+        margin-top: 1px;
+    }
+
+    /* Блок с информацией */
+    .footer__info {
+        flex-direction: column;
+        left: 20px;
+        grid-row: 3;
+        margin-top: 32px;
+        gap: 28px;
+    }
+
+    /* Фон */
+    .background {
+        display: none;
+    }
+}
+
+/* Стили для iPhone 11 Pro Max */
+@media only screen and (min-width: 414px) and (max-width: 767px) and (-webkit-min-device-pixel-ratio: 3) {
+    .container {
+        width: 414px;
+    }
+
+    /*Шапка*/
+    .header {
+        width: 414px;
+    }
+
+    /*Логотип*/
+    .header__logo {
+        left: 24px;
+    }
+
+    /*Меню*/
+    .header__menu {
+        display: none;
+    }
+
+    /*Кнопка*/
+    .header__button {
+        display: none;
+    }
+
+    /* Бургер меню */
+    .header__burger-menu {
+        display: flex;
+        position: relative;
+        left: 302px;
+    }
+
+    /*Тело*/
+    .main {
+        min-width: 374px;
+    }
+
+    /*Навигация - Хлебные крошки*/
+    .breadcrumb {
+        left: 20px;
+    }
+
+    /*Модификатор текущего элемента*/
+    .breadcrumb__item--current {
+        max-width: 224px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------БЛОГ------------------------- */
+    /* ------------------------------------------------------ */
+    /* Блок блог*/
+    .blog {
+        width: 374px;
+        margin: 32px auto 0 20px;
+        gap: 16px;
+    }
+
+    /* Заголовок блога */
+    .blog-title {
+        font-size: 32px;
+        line-height: 40px;
+        width: 374px;
+    }
+
+    /* Ширина блока тегов */
+    .blog__tags-buttons--width {
+        width: 394px;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+
+    /* Скрол без полосы прокрутки */
+    .blog__tags-buttons--width::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* Тэг */
+    .blog__tags-buttons-tag {
+        white-space: nowrap;
+    }
+
+    /* Большой блок */
+    .blog__blocks--big {
+        width: 374px;
+        grid-template-columns: repeat(auto-fill, minmax(374px, 1fr));
+    }
+
+    /* Маленький блок */
+    .blog__blocks--small {
+        width: 374px;
+        grid-template-columns: repeat(auto-fill, minmax(374px, 1fr));
+        grid-template-rows: repeat(auto-fill, minmax(446px, 1fr));
+    }
+
+    /* Большой пост */
+    .blog__card--big {
+        width: 374px;
+    }
+
+    /* Маленький пост */
+    .blog__card--small {
+        width: 374px;
+    }
+
+    /* Изображение поста */
+    .blog__card-image {
+        object-position: 50% 75%;
+    }
+
+    /* Большое изображение поста */
+    .blog__blocks-card-image--big {
+        width: 374px;
+        height: 206px;
+    }
+
+    /* Маленькое изображение поста */
+    .blog__blocks-card-image--small {
+        width: 374px;
+        height: 206px;
+    }
+
+    /* Тексты в большом посте */
+    .blog__card-texts--big {
+        width: 374px;
+        min-height: 256px;
+    }
+
+    /* Тексты в маленьком посте */
+    .blog__card-texts--small {
+        width: 374px;
+        min-height: 256px;
+    }
+
+    /* Превью текста в большом посте */
+    .blog__card-preview--big {
+        width: 342px;
+    }
+
+    /* Превью текста в маленьком посте */
+    .blog__card-preview--small {
+        width: 342px;
+    }
+
+    /* Ширина описания в большом посте */
+    .blog__card-description--big {
+        width: 342px;
+    }
+
+    /* Ширина описания в маленьком посте */
+    .blog__card-description--small {
+        width: 342px;
+    }
+
+    /* Заголовок */
+    .blog__card-description-title--big {
+        width: 342px;
+    }
+
+    /* Заголовок в маленьком посте */
+    .blog__card-description-title--small {
+        width: 342px;
+    }
+
+    /* Текст поста в большом блоке */
+    .blog__card-text--big {
+        width: 342px;
+    }
+
+    /* Текст поста в маленьком блоке */
+    .blog__card-text--small {
+        width: 342px;
+    }
+
+    /* Фон блога */
+    .blog-background {
+        display: none;
+    }
+
+    /* Кнопка ещё */
+    .more {
+        left: 116px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------СТАТЬЯ------------------------- */
+    /* ------------------------------------------------------ */
+    .content {
+        width: 414px;
+        margin: 32px auto 0 20px;
+        gap: 16px;
+        flex-direction: column;
+        border: none
+    }
+
+    /*Статья*/
+    .article {
+        width: 374px;
+        gap: 24px;
+    }
+
+    /* Заголовок статьи */
+    .article__header-title {
+        font-size: 32px;
+        line-height: 40px;
+    }
+
+    /* Автор статьи */
+    .article__author {
+        width: 292px;
+    }
+
+    /* Главное фото статьи */
+    .article__main-image {
+        width: 100%;
+        height: 207px;
+        object-fit: cover;
+    }
+
+    /* Содержание статьи */
+    .article__contents {
+        width: 414px;
+    }
+
+    /* Список элементов содержания статьи */
+    .article__contents-list {
+        width: 414px;
+        gap: 24px;
+    }
+
+    /* Подсписки элементов содержания статьи */
+    .article__contents-sublist {
+        margin-top: 16px;
+    }
+
+    /* Элемент списка содержания статьи */
+    .article__contents-item {
+        margin-left: 16px;
+    }
+
+    /* Ссылка в содержании статьи */
+    .article__contents-link {
+        display: flex;
+        width: 342px;
+        height: 32px;
+    }
+
+    /*Раздел статьи*/
+    .article__section {
+        width: 374px;
+    }
+
+    /* Текст раздела статьи */
+    .article__section-text {
+        width: 374px;
+    }
+
+    /*Текст цитаты*/
+    .article__quote-text {
+        width: 374px;
+    }
+
+    /*Изображение*/
+    .article__figure-image {
+        width: 374px;
+        height: 207px;
+    }
+
+    /*Раздел комментарий*/
+    .article__comment {
+        width: 374px;
+    }
+
+    /*Текст комментария*/
+    .article__comment-text {
+        width: 374px;
+        margin-top: 24px;
+        left: 0;
+    }
+
+    /*Блок в ряд*/
+    .article__block--row {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /*Изображение в блоке в ряд*/
+    .article__block-image--row {
+        width: 374px;
+    }
+
+    /* Изображение в блоке в столбец*/
+    .article__block-image--column {
+        width: 374px;
+    }
+
+    /*Текст в блоке в ряд*/
+    .article__block-text--row {
+        width: 374px;
+    }
+
+    /*Текст в блоке в столбец*/
+    .article__block-text--column {
+        width: 374px;
+    }
+
+    .article__tags {
+        display: none;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------РЕКЛАМА------------------------ */
+    /* ------------------------------------------------------ */
+    /* Реклама */
+    .ads {
+        width: 374px;
+    }
+
+    /* Рекламные карточки */
+    .ads__cards {
+        grid-template-columns: repeat(auto-fill, minmax(374px, 1fr));
+        grid-template-rows: repeat(auto-fill, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    /* Рекламная карточка */
+    .ads__card {
+        width: 374px;
+    }
+
+    /* Блок карточки сервиса Qlick */
+    .service-click-block {
+        width: 310px;
+    }
+
+    /* Заголовок карточки сервиса Qlick */
+    .service-click-title {
+        width: 310px;
+        height: 54px;
+    }
+
+    /* Текст карточки сервиса Qlick */
+    .service-click-text {
+        width: 310px;
+        height: 80px;
+    }
+
+    /* Блок карточки Психолог */
+    .psychologist-block {
+        width: 250px;
+    }
+
+    /* Тэги */
+    .psychologist__person-tags {
+        left: -32px;
+    }
+
+    /* Карточка Дарите заботу */
+    .give-care {
+        height: 242px;
+    }
+
+    /* Заголовок */
+    .give-care-title {
+        width: 253px;
+    }
+
+    /* Позиция голубого подарка */
+    .give-care__gifts-blue--position {
+        background-size: contain;
+        background-position: center;
+        width: 190px;
+        height: 159px;
+        left: 147px;
+        top: 99px;
+    }
+
+    /* Позиция желтого подарка */
+    .give-care__gifts-yellow--position {
+        background-size: contain;
+        background-position: center;
+        width: 163px;
+        height: 134px;
+        top: 121px;
+        left: 18px;
+    }
+
+    /* Позиция красного подарка */
+    .give-care__gifts-red--position {
+        background-size: contain;
+        background-position: center;
+        width: 136px;
+        height: 96px;
+        top: 176px;
+        left: 221px;
+    }
+
+    /* Карточка покупки курск видесессий */
+    .video-sessions {
+        height: 242px;
+
+    }
+
+    /* Блок */
+    .video-sessions__block {
+        width: 292px;
+        margin: 0;
+        gap: 8px;
+    }
+
+    /* Текст */
+    .video-sessions__block-text {
+        width: 292px;
+        height: 60px;
+    }
+
+    /* Позиция голубой открытки */
+    .video-sessions__block-postcard-blue--position {
+        width: 137px;
+        height: 121px;
+        top: 174px;
+        left: 216px;
+    }
+
+    /* Позиция красной открытки */
+    .video-sessions__block-postcard-red--position {
+        width: 144px;
+        height: 121px;
+        top: 145px;
+        left: 173px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* ------------------ОТКЛИК О ПРОБЛЕМЕ------------------- */
+    /* ------------------------------------------------------ */
+    /* Блок отклик о проблеме*/
+    .report-problem {
+        display: none;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------ПОДВАЛ------------------------- */
+    /* ------------------------------------------------------ */
+    /* Подвал */
+    .footer {
+        position: relative;
+        display: grid;
+        justify-content: center;
+        grid-template-rows: auto auto auto;
+        width: 414px;
+        height: 746px;
+    }
+
+    /* Блок с внутренними элементами*/
+    .footer__inner {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: 1fr auto auto;
+        align-items: flex-start;
+        gap: 31px;
+        position: relative;
+        height: 184px;
+        left: 0;
+        margin-top: 40px;
+        grid-row: 1;
+    }
+
+    /* Меню */
+    .footer__menu {
+        width: 375px;
+        gap: 165px;
+    }
+
+    /* Подписки */
+    .footer__subscription {
+        width: 375px;
+    }
+
+    /* Форма подписок */
+    .footer__subscription-form {
+        width: 375px;
+    }
+
+    /* Форма отправки email */
+    .footer__subscription-form-subscribe {
+        width: 375px;
+    }
+
+    /* Описание */
+    .footer__description {
+        width: 375px;
+    }
+
+    /* Контакты */
+    .footer__contacts {
+        width: 375px;
+    }
+
+    /* Блок социальные сети */
+    .footer__contacts-social-networks {
+        margin-top: 70px;
+    }
+
+    /* Разделительная линия футера */
+    .footer__dividing-line {
+        left: 20px;
+        right: 20px;
+        bottom: 47%;
+        grid-row: 2;
+        margin-top: 1px;
+    }
+
+    /* Блок с информацией */
+    .footer__info {
+        flex-direction: column;
+        left: 20px;
+        grid-row: 3;
+        margin-top: 32px;
+        gap: 28px;
+    }
+
+    /* Фон */
+    .background {
+        display: none;
+    }
+}
+
+/* Стили для iPad mini 12.9" (и в портретной, и в альбомной) */
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+    .container {
+        width: 768px;
+    }
+
+    /*Шапка*/
+    .header {
+        width: 768px;
+    }
+
+    /*Логотип*/
+    .header__logo {
+        left: 20px;
+    }
+
+    /*Меню*/
+    .header__menu {
+        display: none;
+    }
+
+    /*Кнопка*/
+    .header__button {
+        display: none;
+    }
+
+    /* Бургер меню */
+    .header__burger-menu {
+        display: flex;
+        position: relative;
+        left: 660px;
+    }
+
+    /*Тело*/
+    .main {
+        min-width: 768px;
+    }
+
+    /*Навигация - Хлебные крошки*/
+    .breadcrumb {
+        left: 20px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------БЛОГ------------------------- */
+    /* ------------------------------------------------------ */
+    /* Блок блог*/
+    .blog {
+        width: 728px;
+        margin: 40px auto 0 20px;
+    }
+
+    /* Заголовок блога */
+    .blog-title {
+        width: 527px;
+    }
+
+    /* Ширина блока тегов */
+    .blog__tags-buttons--width {
+        width: 728px;
+        flex-wrap: wrap;
+    }
+
+    /* Большой блок */
+    .blog__blocks--big {
+        width: 728px;
+        grid-template-columns: repeat(auto-fill, minmax(728px, 1fr));
+    }
+
+    /* Маленький блок */
+    .blog__blocks--small {
+        width: 728px;
+        grid-template-columns: repeat(auto-fill, minmax(352px, 1fr));
+        grid-template-rows: repeat(auto-fill, minmax(446px, 1fr));
+    }
+
+    /* Большой пост */
+    .blog__card--big {
+        width: 728px;
+    }
+
+    /* Маленький пост */
+    .blog__card--small {
+        width: 352px;
+    }
+
+    /* Изображение поста */
+    .blog__card-image {
+        object-position: 50% 75%;
+    }
+
+    /* Большое изображение поста */
+    .blog__blocks-card-image--big {
+        width: 728px;
+        height: 404px;
+    }
+
+    /* Маленькое изображение поста */
+    .blog__blocks-card-image--small {
+        width: 352px;
+    }
+
+    /* Тексты в большом посте */
+    .blog__card-texts--big {
+        width: 728px;
+        min-height: 196px;
+    }
+
+    /* Тексты в маленьком посте */
+    .blog__card-texts--small {
+        width: 352px;
+        height: 241px;
+    }
+
+    /* Превью текста в большом посте */
+    .blog__card-preview--big {
+        width: 696px;
+    }
+
+    /* Превью текста в маленьком посте */
+    .blog__card-preview--small {
+        width: 320px;
+    }
+
+    /* Ширина описания в большом посте */
+    .blog__card-description--big {
+        width: 696px;
+    }
+
+    /* Ширина описания в маленьком посте */
+    .blog__card-description--small {
+        width: 320px;
+    }
+
+    /* Заголовок */
+    .blog__card-description-title--big {
+        width: 696px;
+    }
+
+    /* Заголовок в маленьком посте */
+    .blog__card-description-title--small {
+        width: 320px;
+    }
+
+    /* Текст поста в большом блоке */
+    .blog__card-text--big {
+        width: 696px;
+    }
+
+    /* Текст поста в маленьком блоке */
+    .blog__card-text--small {
+        width: 320px;
+    }
+
+    /* Фон блога */
+    .blog-background {
+        display: none;
+    }
+
+    /* Кнопка ещё */
+    .more {
+        left: 297px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------СТАТЬЯ------------------------- */
+    /* ------------------------------------------------------ */
+    .content {
+        width: 728px;
+        gap: 16px;
+        flex-direction: column;
+        border: none
+    }
+
+    /*Статья*/
+    .article {
+        width: 728px;
+    }
+
+    /* Автор статьи */
+    .article__author {
+        width: 292px;
+    }
+
+    /* Содержание статьи */
+    .article__contents {
+        width: 727px;
+    }
+
+    /* Список элементов содержания статьи */
+    .article__contents-list {
+        width: 727px;
+    }
+
+    /* Ссылка в содержании статьи */
+    .article__contents-link {
+        width: 727px;
+    }
+
+    /*Раздел статьи*/
+    .article__section {
+        width: 690px;
+    }
+
+    /* Текст раздела статьи */
+    .article__section-text {
+        width: 728px;
+    }
+
+    /*Текст цитаты*/
+    .article__quote-text {
+        width: 680px;
+    }
+
+    /*Изображение*/
+    .article__figure-image {
+        width: 728px;
+    }
+
+    /*Раздел комментарий*/
+    .article__comment {
+        width: 728px;
+    }
+
+    /*Блок в ряд*/
+    .article__block--row {
+        gap: 16px;
+    }
+
+    /*Изображение в блоке в ряд*/
+    .article__block-image--row {
+        width: 294px;
+    }
+
+    /* Изображение в блоке в столбец*/
+    .article__block-image--column {
+        width: 356px;
+    }
+
+    /*Текст в блоке в ряд*/
+    .article__block-text--row {
+        width: 418px;
+    }
+
+    /*Текст в блоке в столбец*/
+    .article__block-text--column {
+        width: 356px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------РЕКЛАМА------------------------ */
+    /* ------------------------------------------------------ */
+    /* Реклама */
+    .ads {
+        width: 728px;
+    }
+
+    /* Рекламные карточки */
+    .ads__cards {
+        grid-template-columns: repeat(auto-fill, minmax(356px, 1fr));
+        grid-template-rows: repeat(auto-fill, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    /* Рекламная карточка */
+    .ads__card {
+        width: 356px;
+    }
+
+    /* Блок карточки сервиса Qlick */
+    .service-click-block {
+        width: 310px;
+    }
+
+    /* Заголовок карточки сервиса Qlick */
+    .service-click-title {
+        width: 310px;
+        height: 54px;
+    }
+
+    /* Текст карточки сервиса Qlick */
+    .service-click-text {
+        width: 310px;
+        height: 80px;
+    }
+
+    /* Блок карточки Психолог */
+    .psychologist-block {
+        width: 250px;
+    }
+
+    /* Тэги */
+    .psychologist__person-tags {
+        left: -32px;
+    }
+
+    /* Карточка Дарите заботу */
+    .give-care {
+        height: 242px;
+    }
+
+    /* Заголовок */
+    .give-care-title {
+        width: 253px;
+    }
+
+    /* Позиция голубого подарка */
+    .give-care__gifts-blue--position {
+        background-size: contain;
+        background-position: center;
+        width: 190px;
+        height: 159px;
+        left: 147px;
+        top: 109px;
+    }
+
+    /* Позиция желтого подарка */
+    .give-care__gifts-yellow--position {
+        background-size: contain;
+        background-position: center;
+        width: 163px;
+        height: 134px;
+        top: 151px;
+        left: 18px;
+    }
+
+    /* Позиция красного подарка */
+    .give-care__gifts-red--position {
+        background-size: contain;
+        background-position: center;
+        width: 136px;
+        height: 96px;
+        top: 195px;
+        left: 221px;
+    }
+
+    /* Карточка покупки курск видесессий */
+    .video-sessions {
+        height: 242px;
+    }
+
+    /* Блок */
+    .video-sessions__block {
+        width: 292px;
+        margin: 0;
+        gap: 8px;
+    }
+
+    /* Текст */
+    .video-sessions__block-text {
+        width: 292px;
+    }
+
+    /* Позиция голубой открытки */
+    .video-sessions__block-postcard-blue--position {
+        width: 137px;
+        height: 121px;
+        top: 184px;
+        left: 216px;
+    }
+
+    /* Позиция красной открытки */
+    .video-sessions__block-postcard-red--position {
+        width: 144px;
+        height: 121px;
+        top: 153px;
+        left: 173px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* ------------------ОТКЛИК О ПРОБЛЕМЕ------------------- */
+    /* ------------------------------------------------------ */
+    /* Блок отклик о проблеме*/
+    .report-problem {
+        display: none;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------ПОДВАЛ------------------------- */
+    /* ------------------------------------------------------ */
+    /* Подвал */
+    .footer {
+        position: relative;
+        display: grid;
+        grid-template-rows: auto auto auto;
+        width: 768px;
+        height: 454px;
+    }
+
+    /* Блок с внутренними элементами*/
+    .footer__inner {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 1fr auto auto;
+        align-items: flex-start;
+        gap: 31px;
+        position: relative;
+        width: 768px;
+        height: 184px;
+        left: 20px;
+        margin-top: 40px;
+        grid-row: 1;
+    }
+
+    /* Меню */
+    .footer__menu {
+        width: 247px;
+        gap: 30px;
+    }
+
+    /* Разделительная линия футера */
+    .footer__dividing-line {
+        left: 20px;
+        right: 20px;
+        bottom: 33%;
+        grid-row: 2;
+        margin-top: 1px;
+    }
+
+    /* Блок с информацией */
+    .footer__info {
+        left: 20px;
+        bottom: 16px;
+        grid-row: 3;
+    }
+
+    /* Фон */
+    .background {
+        display: none;
+    }
+}
+
+/* Стили для iPad Pro 12.9" (и в портретной, и в альбомной) */
+@media only screen and (min-width: 1024px) and (max-width: 1366px) {
+    .container {
+        width: 1024px;
+    }
+
+    /*Шапка*/
+    .header {
+        width: 1024px;
+    }
+
+    /*Логотип*/
+    .header__logo {
+        left: 32px;
+    }
+
+    /*Меню*/
+    .header__menu {
+        width: 627px;
+        left: 64px;
+    }
+
+    /*Список в меню*/
+    .header__menu-list {
+        gap: 16px;
+    }
+
+    /*Элемент списка меню*/
+    .header__menu-item {
+        font-weight: 400;
+    }
+
+    /*Кнопка*/
+    .header__button {
+        left: 85px;
+    }
+
+    /*Раскрывающийся список в меню*/
+    .dropdown-list {
+        width: 105px;
+        gap: 4px;
+    }
+
+    /*Тело*/
+    .main {
+        min-width: 960px;
+    }
+
+    /*Навигация - Хлебные крошки*/
+    .breadcrumb {
+        left: 32px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------БЛОГ------------------------- */
+    /* ------------------------------------------------------ */
+    /* Блок блог*/
+    .blog {
+        width: 1024px;
+        margin: 40px auto 0 32px;
+    }
+
+    /* Заголовок блога */
+    .blog-title {
+        width: 527px;
+    }
+
+    /* Ширина блока тегов */
+    .blog__tags-buttons--width {
+        width: 934px;
+        flex-wrap: wrap;
+    }
+
+    /* Большой блок */
+    .blog__blocks--big {
+        width: 960px;
+        grid-template-columns: repeat(auto-fill, minmax(468px, 1fr));
+    }
+
+    /* Маленький блок */
+    .blog__blocks--small {
+        width: 960px;
+        grid-template-columns: repeat(auto-fill, minmax(304px, 1fr));
+        grid-template-rows: repeat(auto-fill, minmax(458px, 1fr));
+    }
+
+    /* Большой пост */
+    .blog__card--big {
+        width: 468px;
+    }
+
+    /* Маленький пост */
+    .blog__card--small {
+        width: 304px;
+    }
+
+    /* Изображение поста */
+    .blog__card-image {
+        object-position: 50% 75%;
+    }
+
+    /* Большое изображение поста */
+    .blog__blocks-card-image--big {
+        width: 468px;
+    }
+
+    /* Маленькое изображение поста */
+    .blog__blocks-card-image--small {
+        width: 304px;
+    }
+
+    /* Тексты в большом посте */
+    .blog__card-texts--big {
+        width: 468px;
+        min-height: 240px;
+    }
+
+    /* Тексты в маленьком посте */
+    .blog__card-texts--small {
+        width: 304px;
+        height: 253px;
+    }
+
+    /* Превью текста в большом посте */
+    .blog__card-preview--big {
+        width: 436px;
+    }
+
+    /* Превью текста в маленьком посте */
+    .blog__card-preview--small {
+        width: 272px;
+    }
+
+    /* Ширина описания в большом посте */
+    .blog__card-description--big {
+        width: 436px;
+    }
+
+    /* Ширина описания в маленьком посте */
+    .blog__card-description--small {
+        width: 272px;
+    }
+
+    /* Заголовок в большом посте */
+    .blog__card-description-title--big {
+        width: 436px;
+    }
+
+    /* Заголовок в маленьком посте */
+    .blog__card-description-title--small {
+        width: 272px;
+    }
+
+    /* Текст поста в большом блоке */
+    .blog__card-text--big {
+        width: 436px;
+    }
+
+    /* Текст поста в маленьком блоке */
+    .blog__card-text--small {
+        width: 272px;
+    }
+
+    /* Фон блога */
+    .blog-background {
+        display: none;
+    }
+
+    /* Кнопка ещё */
+    .more {
+        left: 421px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------СТАТЬЯ------------------------- */
+    /* ------------------------------------------------------ */
+    .content {
+        width: 960px;
+        margin: 40px 32px 0 32px;
+        gap: 24px;
+        border: none
+    }
+
+    /*Статья*/
+    .article {
+        width: 960px;
+    }
+
+    /* Автор статьи */
+    .article__author {
+        width: 292px;
+    }
+
+    /* Содержание статьи */
+    .article__contents {
+        width: 588px;
+    }
+
+    /* Список элементов содержания статьи */
+    .article__contents-list {
+        width: 588px;
+    }
+
+    /* Ссылка в содержании статьи */
+    .article__contents-link {
+        width: 556px;
+    }
+
+    /*Раздел статьи*/
+    .article__section {
+        width: 714px;
+    }
+
+    /* Текст раздела статьи */
+    .article__section-text {
+        width: 714px;
+    }
+
+    /*Текст цитаты*/
+    .article__quote-text {
+        width: 666px;
+    }
+
+    /*Изображение*/
+    .article__figure-image {
+        width: 714px;
+    }
+
+    /*Раздел комментарий*/
+    .article__comment {
+        width: 714px;
+    }
+
+    /*Блок в ряд*/
+    .article__block--row {
+        gap: 24px;
+    }
+
+    /*Изображение в блоке в ряд*/
+    .article__block-image--row {
+        width: 281px;
+    }
+
+    /* Изображение в блоке в столбец*/
+    .article__block-image--column {
+        width: 345px;
+    }
+
+    /*Текст в блоке в ряд*/
+    .article__block-text--row {
+        width: 408px;
+    }
+
+    /*Текст в блоке в столбец*/
+    .article__block-text--column {
+        width: 345px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------РЕКЛАМА------------------------ */
+    /* ------------------------------------------------------ */
+    /* Реклама */
+    .ads {
+        width: 222px;
+    }
+
+    /* Рекламные карточки */
+    .ads__cards {
+        grid-template-columns: repeat(auto-fill, minmax(222px, 1fr));
+    }
+
+    /* Рекламная карточка */
+    .ads__card {
+        width: 222px;
+    }
+
+    /* Блок карточки сервиса Qlick */
+    .service-click-block {
+        width: 182px;
+    }
+
+    /* Фон карточки сервиса Qlick */
+    .service-click-background {
+        width: 181px;
+        height: 145px;
+    }
+
+    .service-click-background--front {
+        width: 181px;
+        height: 181px;
+    }
+
+    .service-click-background--back {
+        width: 107.51px;
+        height: 93.02px;
+        bottom: 50px;
+    }
+
+    /* Заголовок карточки сервиса Qlick */
+    .service-click-title {
+        width: 182px;
+        height: 78px;
+    }
+
+    /* Текст карточки сервиса Qlick */
+    .service-click-text {
+        width: 182px;
+        height: 120px;
+    }
+
+    /* Блок карточки Психолог */
+    .psychologist-block {
+        width: 174px;
+    }
+
+    /* Позиция голубого подарка */
+    .give-care__gifts-blue--position {
+        width: 167px;
+        height: 159px;
+        left: 64px;
+    }
+
+    /* Позиция желтого подарка */
+    .give-care__gifts-yellow--position {
+        width: 136px;
+        height: 146px;
+        left: -40px;
+    }
+
+    /* Позиция красного подарка */
+    .give-care__gifts-red--position {
+        width: 106px;
+        height: 120px;
+        left: 136px;
+    }
+
+    /* Блок */
+    .video-sessions__block {
+        width: 218px;
+    }
+
+    /* Позиция голубой открытки */
+    .video-sessions__block-postcard-blue--position {
+        left: 146px;
+    }
+
+    /* Позиция красной открытки */
+    .video-sessions__block-postcard-red--position {
+        width: 88px;
+        height: 82px;
+        left: 138px;
+    }
+
+    /* ------------------------------------------------------ */
+    /* -----------------------ПОДВАЛ------------------------- */
+    /* ------------------------------------------------------ */
+    /* Подвал */
+    .footer {
+        width: 1024px;
+    }
+
+    /* Блок с внутренними элементами*/
+    .footer__inner {
+        width: 960px;
+        left: 38px;
+        gap: 21px;
+    }
+
+    /* Меню */
+    .footer__menu {
+        gap: 30px;
+        width: 247px;
+    }
+
+    /* Список меню */
+    .footer__menu-list {
+        width: 111px;
+    }
+
+    /* Подписки */
+    .footer__subscription {
+        width: 450px;
+    }
+
+    /* Блок с информацией */
+    .footer__info {
+        left: 32px;
+    }
+
+    /*Блок списка тегов*/
+    .article__tags {
+        display: none;
+    }
+
+    /* Блок отклик о проблеме */
+    .report-problem {
+        display: none;
+    }
+
+    /* Фон */
+    .background {
+        display: none;
+    }
+}
+
+
+
