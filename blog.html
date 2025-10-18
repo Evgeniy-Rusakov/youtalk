@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+	<title>Блог</title>
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap&subset=cyrillic,cyrillic-ext,latin-ext"
+	      rel="stylesheet">
+	<link rel="stylesheet" href="./assets/style/style.css">
+	<script defer src="assets/js/burger-menu.js"></script>
+</head>
+<body>
+<div class="container">
+	<!-- Шапка сайта -->
+	<header class="header">
+		<!-- Логотип -->
+		<div class="header__logo pointer">
+			<a href="#">
+				<img src="./assets/images/logo.svg" alt="Logo">
+			</a>
+		</div>
+		<!-- Основное меню -->
+		<nav class="header__menu">
+			<ul class="header__menu-list">
+				<li class="header__menu-item pointer">
+					<a class="header__menu-link" href="#" aria-label="О нас">О нас</a>
+				</li>
+				<li class="header__menu-item pointer">
+					<a class="header__menu-link" href="#" aria-label="Тарифы">Тарифы</a>
+				</li>
+				<li class="header__menu-item pointer">
+					<a class="header__menu-link" href="#" aria-label="Для бизнеса">Для бизнеса</a>
+				</li>
+				<li class="header__menu-item pointer">
+					<a class="header__menu-link" href="#" aria-label="Психологам">Психологам</a>
+				</li>
+				<li class="header__menu-item pointer">
+					<a class="header__menu-link" href="#" aria-label="Сертификат">Сертификат</a>
+				</li>
+				<li class="header__menu-item dropdown-list pointer">
+					<a class="header__menu-link" href="#" aria-label="Материалы">Материалы</a>
+					<span class="caret"></span>
+				</li>
+				<li class="header__menu-item pointer">
+					<a class="header__menu-link" href="#">FAQ</a>
+				</li>
+			</ul>
+		</nav>
+		<!-- Бургер меню -->
+		<nav class="header__burger-menu">
+			<div class="header__burger-menu-icon">
+				<img src="./assets/images/burger-menu.svg" alt="Burger menu">
+			</div>
+			<ul class="header__burger-menu-list">
+				<li class="header__burger-menu-item pointer">
+					<a class="header__burger-menu-link" href="#" aria-label="О нас">О нас</a>
+				</li>
+				<li class="header__burger-menu-item pointer">
+					<a class="header__burger-menu-link" href="#" aria-label="Тарифы">Тарифы</a>
+				</li>
+				<li class="header__burger-menu-item pointer">
+					<a class="header__burger-menu-link" href="#" aria-label="Для бизнеса">Для бизнеса</a>
+				</li>
+				<li class="header__burger-menu-item pointer">
+					<a class="header__burger-menu-link" href="#" aria-label="Психологам">Психологам</a>
+				</li>
+				<li class="header__burger-menu-item pointer">
+					<a class="header__burger-menu-link" href="#" aria-label="Сертификат">Сертификат</a>
+				</li>
+				<li class="header__burger-menu-item dropdown-list pointer">
+					<a class="header__burger-menu-link" href="#" aria-label="Материалы">Материалы</a>
+					<span class="caret"></span>
+				</li>
+				<li class="header__burger-menu-item pointer">
+					<a class="header__burger-menu-link" href="#">FAQ</a>
+				</li>
+			</ul>
+		</nav>
+		<!-- Кнопка подбора психолога -->
+		<button class="header__button pointer" aria-label="Подобрать психолога">
+			<span class="header__button-text">Подобрать психолога</span>
+		</button>
+	</header>
+	<!-- Тело сайта -->
+	<main class="main">
+		<!-- Хлебные крошки -->
+		<nav class="breadcrumb">
+			<ul class="breadcrumb__list">
+				<li class="breadcrumb__item breadcrumb__item--previous">
+					<a href="#" class="breadcrumb__link" aria-label="Главная">Главная</a>
+					<span class="arrow"></span>
+				</li>
+				<li class="breadcrumb__item breadcrumb__item--current">
+					<a href="#" class="breadcrumb__link" aria-current="page" aria-label="Блог">Блог</a>
+				</li>
+			</ul>
+		</nav>
+		<!-- Блог -->
+		<section class="blog">
+			<h1 class="blog-title">Блог</h1>
+			<div class="blog__tags-buttons blog__tags-buttons--width">
+				<button class="blog__tags-buttons-tag pointer" aria-label="Все"><span class="smiling-face"></span>Все
+				</button>
+				<button class="blog__tags-buttons-tag pointer" aria-label="Самооценка и самопринятие">Самооценка и
+					самопринятие
+				</button>
+				<button class="blog__tags-buttons-tag pointer blog__tags-buttons-tag--active" aria-label="Self">
+					<span class="unicorn"></span>Self
+				</button>
+				<button class="blog__tags-buttons-tag pointer" aria-label="Чувства и эмоции">Чувства и эмоции
+				</button>
+				<button class="blog__tags-buttons-tag pointer" aria-label="Тревога">Тревога</button>
+				<button class="blog__tags-buttons-tag pointer" aria-label="Упражнения">Упражнения</button>
+				<button class="blog__tags-buttons-tag pointer" aria-label="Психология питания">Психология
+					питания
+				</button>
+				<button class="blog__tags-buttons-tag pointer" aria-label="Насилие">Насилие</button>
+				<button class="blog__tags-buttons-tag pointer" aria-label="Личное здоровье">Личное здоровье
+				</button>
+			</div>
+			<div class="blog__blocks">
+				<div class="blog__blocks--big">
+					<article class="blog__card--big pointer">
+						<div class="blog__card-images blog__blocks-card-image--big">
+							<div class="blog__tags-buttons blog__card-tags">
+								<button class="blog__tags-buttons-tag pointer" aria-label="Self"><span
+										class="unicorn"></span>Self
+								</button>
+								<button class="blog__tags-buttons-tag pointer"
+								        aria-label="Самооценка и самопринятие"><span
+										class="unicorn"></span> Самооценка и самопринятие
+								</button>
+							</div>
+							<img class="blog__card-image" src="./assets/images/posts/chicken-eggs.png"
+							     alt="Chicken eggs">
+						</div>
+						<div class="blog__card-texts blog__card-texts--big">
+							<div class="blog__card-preview blog__card-preview--big">
+								<div class="blog__card-description blog__card-description--big">
+									<h4 class="blog__card-description-title blog__card-description-title--big">
+										Эмоциональное выгорание – стадии и симптомы, методы восстановления и
+										профилактики</h4>
+									<p class="article__author">Автор: Лиза Файнтух</p>
+								</div>
+								<div class="blog__card-text blog__card-text--big">Изначально термин «эмоциональное
+									профессиональной сфере и
+									относился...
+								</div>
+							</div>
+							<div class="blog__card-publication-date">21.08.2021</div>
+						</div>
+					</article>
+					<article class="blog__card--big pointer">
+						<div class="blog__card-images blog__blocks-card-image--big">
+							<div class="blog__tags-buttons blog__card-tags">
+								<button class="blog__tags-buttons-tag pointer" aria-label="Self"><span
+										class="unicorn"></span>Self
+								</button>
+							</div>
+							<img class="blog__card-image" src="./assets/images/posts/running.png" alt="Running">
+						</div>
+						<div class="blog__card-texts blog__card-texts--big">
+							<div class="blog__card-preview blog__card-preview--big">
+								<div class="blog__card-description blog__card-description--big">
+									<h4 class="blog__card-description-title blog__card-description-title--big">Как не
+										утонуть в тревоге и управлять своими страхами</h4>
+									<p class="article__author">Автор: Екатерина Бельтюкова</p>
+								</div>
+								<div class="blog__card-text blog__card-text--big">Один из самых важных навыков, которые
+									может дать работа с
+									психотерапевтом - умение в разных ситуациях по-разному обходиться ...
+								</div>
+							</div>
+							<div class="blog__card-publication-date">11.08.2021</div>
+						</div>
+					</article>
+				</div>
+				<div class="blog__blocks--small">
+					<article class="blog__card--small pointer">
+						<div class="blog__card-images blog__blocks-card-image--small">
+							<div class="blog__tags-buttons blog__card-tags">
+								<button class="blog__tags-buttons-tag pointer" aria-label="Психология питания">
+									<span class="unicorn"></span>Психология питания
+								</button>
+								<button class="blog__tags-buttons-tag pointer"
+								        aria-label="Самооценка и самопринятие"><span class="unicorn"></span>Самооценка и
+									самопринятие
+								</button>
+							</div>
+							<img class="blog__card-image" src="./assets/images/posts/dream.png" alt="Dream">
+						</div>
+						<div class="blog__card-texts blog__card-texts--small">
+							<div class="blog__card-preview blog__card-preview--small">
+								<div class="blog__card-description blog__card-description--small">
+									<h4 class="blog__card-description-title blog__card-description-title--small">
+										Эмоциональное выгорание – стадии и симптомы, методы восстановления и
+										профилактики</h4>
+									<p class="article__author">Автор: Лиза Файнтух</p>
+								</div>
+								<div class="blog__card-text blog__card-text--small">Изначально термин «эмоциональное
+									профессиональной сфере и
+									относился...
+								</div>
+							</div>
+							<div class="blog__card-publication-date">21.08.2021</div>
+						</div>
+					</article>
+					<article class="blog__card--small pointer">
+						<div class="blog__card-images blog__blocks-card-image--small">
+							<div class="blog__tags-buttons blog__card-tags">
+								<button class="blog__tags-buttons-tag pointer" aria-label="Self"><span
+										class="unicorn"></span>Self
+								</button>
+							</div>
+							<img class="blog__card-image" src="./assets/images/posts/girl-in-pool.png"
+							     alt="Girl in the pool">
+						</div>
+						<div class="blog__card-texts blog__card-texts--small">
+							<div class="blog__card-preview blog__card-preview--small">
+								<div class="blog__card-description blog__card-description--small">
+									<h4 class="blog__card-description-title blog__card-description-title--small">Как не
+										утонуть в тревоге и управлять своими страхами</h4>
+									<p class="article__author">Автор: Екатерина Бельтюкова</p>
+								</div>
+								<div class="blog__card-text blog__card-text--small">Один из самых важных навыков,
+									которые может дать работа с
+									психотерапевтом - умение в разных ситуациях по-разному обходиться ...
+								</div>
+							</div>
+							<div class="blog__card-publication-date">11.08.2021</div>
+						</div>
+					</article>
+					<article class="blog__card--small pointer">
+						<div class="blog__card-images blog__blocks-card-image--small">
+							<div class="blog__tags-buttons blog__card-tags">
+								<button class="blog__tags-buttons-tag pointer" aria-label="Self"><span
+										class="unicorn"></span>Self
+								</button>
+							</div>
+							<img class="blog__card-image" src="./assets/images/posts/angry-smiley.png"
+							     alt="Angry smiley">
+						</div>
+						<div class="blog__card-texts blog__card-texts--small">
+							<div class="blog__card-preview blog__card-preview--small">
+								<div class="blog__card-description blog__card-description--small">
+									<h4 class="blog__card-description-title blog__card-description-title--small">Как
+										управлять своими эмоциями: 8 шагов</h4>
+									<p class="article__author">Автор: Екатерина Бельтюкова</p>
+								</div>
+								<div class="blog__card-text blog__card-text--small">Клиенты часто спрашивают, как
+									КОНТРОЛИРОВАТЬ свои негативные
+									эмоции. Пришло время об этом написать!
+								</div>
+							</div>
+							<div class="blog__card-publication-date">07.08.2021</div>
+						</div>
+					</article>
+					<article class="blog__card--small pointer">
+						<div class="blog__card-images blog__blocks-card-image--small">
+							<div class="blog__tags-buttons blog__card-tags">
+								<button class="blog__tags-buttons-tag pointer" aria-label="Self"><span
+										class="unicorn"></span>Self
+								</button>
+							</div>
+							<img class="blog__card-image" src="./assets/images/posts/woman-at-laptop.png"
+							     alt="Woman at laptop">
+						</div>
+						<div class="blog__card-texts blog__card-texts--small">
+							<div class="blog__card-preview blog__card-preview--small">
+								<div class="blog__card-description blog__card-description--small">
+									<h4 class="blog__card-description-title blog__card-description-title--small">
+										Эмоциональное выгорание – стадии и симптомы, методы восстановления и
+										профилактики</h4>
+									<p class="article__author">Автор: Лиза Файнтух под редакцией Екатерины Бельтюковой
+									</p>
+								</div>
+								<div class="blog__card-text blog__card-text--small">Изначально термин «эмоциональное
+									я...
+								</div>
+							</div>
+							<div class="blog__card-publication-date">21.08.2021</div>
+						</div>
+					</article>
+					<article class="blog__card--small pointer">
+						<div class="blog__card-images blog__blocks-card-image--small">
+							<div class="blog__tags-buttons blog__card-tags">
+								<button class="blog__tags-buttons-tag pointer" aria-label="Self"><span
+										class="unicorn"></span>Self
+								</button>
+							</div>
+							<img class="blog__card-image" src="./assets/images/posts/woman-at-laptop2.png"
+							     alt="Woman at laptop">
+						</div>
+						<div class="blog__card-texts blog__card-texts--small">
+							<div class="blog__card-preview blog__card-preview--small">
+								<div class="blog__card-description blog__card-description--small">
+									<h4 class="blog__card-description-title blog__card-description-title--small">Как не
+										утонуть в тревоге и управлять своими страхами</h4>
+									<p class="article__author">Автор: Екатерина Бельтюкова</p>
+								</div>
+								<div class="blog__card-text blog__card-text--small">Один из самых важных навыков,
+									которые может дать работа с
+									психотерапевтом - умение в разных ситуациях по-разному обходиться ...
+								</div>
+							</div>
+							<div class="blog__card-publication-date">11.08.2021</div>
+						</div>
+					</article>
+					<article class="blog__card--small pointer">
+						<div class="blog__card-images blog__blocks-card-image--small">
+							<div class="blog__tags-buttons blog__card-tags">
+								<button class="blog__tags-buttons-tag pointer" aria-label="Self"><span
+										class="unicorn"></span>Self
+								</button>
+							</div>
+							<img class="blog__card-image" src="./assets/images/posts/people-walking.png"
+							     alt="People are walking">
+						</div>
+						<div class="blog__card-texts blog__card-texts--small">
+							<div class="blog__card-preview blog__card-preview--small">
+								<div class="blog__card-description blog__card-description--small">
+									<h4 class="blog__card-description-title blog__card-description-title--small">Как
+										управлять своими эмоциями: 8 шагов</h4>
+									<p class="article__author">Автор: Екатерина Бельтюкова</p>
+								</div>
+								<div class="blog__card-text blog__card-text--small">Клиенты часто спрашивают, как
+									КОНТРОЛИРОВАТЬ свои негативные
+									эмоции. Пришло время об этом написать!
+								</div>
+							</div>
+							<div class="blog__card-publication-date">07.08.2021</div>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+		<div class="blog-background"></div>
+		<button class="more pointer" aria-label="Загрузить больше статей">Ещё</button>
+	
+	</main>
+	<!-- Подвал сайта -->
+	<footer class="footer">
+		<div class="footer__inner">
+			<nav class="footer__menu">
+				<ul class="footer__menu-list">
+					<li class="footer__menu-item">
+						<a class="footer__menu-link" href="#" aria-label="О нас">О нас</a>
+					</li>
+					<li class="footer__menu-item">
+						<a class="footer__menu-link" href="#" aria-label="Тарифы">Тарифы</a>
+					</li>
+					<li class="footer__menu-item">
+						<a class="footer__menu-link" href="#" aria-label="Для бизнеса">Для бизнеса</a>
+					</li>
+					<li class="footer__menu-item">
+						<a class="footer__menu-link" href="#" aria-label="Психологам">Психологам</a>
+					</li>
+					<li class="footer__menu-item">
+						<a class="footer__menu-link" href="#" aria-label="FAQ">FAQ</a>
+					</li>
+				</ul>
+				<ul class="footer__menu-list">
+					<li class="footer__menu-item">
+						<a class="footer__menu-link" href="#" aria-label="Блог">Блог</a>
+					</li>
+					<li class="footer__menu-item">
+						<a class="footer__menu-link" href="#" aria-label="Вебинары">Вебинары</a>
+					</li>
+					<li class="footer__menu-item">
+						<a class="footer__menu-link" href="#" aria-label="Подкаст">Подкаст</a>
+					</li>
+					<li class="footer__menu-item">
+						<a class="footer__menu-link" href="#" aria-label="Сертификат">Сертификат</a>
+					</li>
+					<li class="footer__menu-item">
+						<a class="footer__menu-link" href="#" aria-label="Контакты">Контакты</a>
+					</li>
+				</ul>
+			</nav>
+			<div class="footer__subscription">
+				<div class="footer__subscription-form">
+					<h4 class="footer__subscription-form-title">Одно письмо в неделю со свежими новостями и акциями</h4>
+					<div class="footer__subscription-form-subscribe">
+						<input type="email" class="footer__subscription-form-subscribe-input" placeholder="Ваш e-mail"
+						       aria-label="Введите ваш email">
+						<button class="footer__subscription-form-subscribe-button pointer" aria-label="Отправить email">
+							<span class="send"></span></button>
+					</div>
+					<div class="footer__description">Подписываясь, я соглашаюсь на обработку персональных данных в
+						соответствии с ФЗ РФ № 152-ФЗ «О персональных данных», а также с Политикой конфиденциальности
+					</div>
+				</div>
+			</div>
+			<div class="footer__contacts">
+				<a class="skolkovo" href="#" target="_blank" aria-label="Сколково"></a>
+				<div class="footer__contacts-social-networks">
+					<a class="footer__contacts-social-networks-link vk" href="#" target="_blank"
+					   aria-label="Вконтакте"></a>
+					<a class="footer__contacts-social-networks-link telegram" href="#" target="_blank"
+					   aria-label="Телеграм"></a>
+					<a class="footer__contacts-social-networks-link twitter" href="#" target="_blank"
+					   aria-label="Твиттер"></a>
+					<a class="footer__contacts-social-networks-link dzen" href="#" target="_blank"
+					   aria-label="Дзен"></a>
+				</div>
+			</div>
+		</div>
+		<div class="footer__dividing-line"></div>
+		<div class="footer__info">
+			<a class="footer__info-link" href="#" target="_blank" aria-label="Копирайт Youtalk, 2018 – 2022">©Youtalk,
+				2018 – 2022</a>
+			<a class="footer__info-link" href="#" target="_blank" aria-label="Юридические документы">Юридические
+				документы</a>
+			<a class="footer__info-link" href="#" target="_blank" aria-label="Способы оплаты">Способы оплаты</a>
+		</div>
+	</footer>
+</div>
+</body>
+</html>
